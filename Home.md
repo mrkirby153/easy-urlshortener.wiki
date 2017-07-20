@@ -1,0 +1,2 @@
+# What is this?
+This is a URL shortener that I made a while back because I wanted a self-hosted URL shortener, but couldn't find one in the 10 minutes I spent Googling. Instead, I spent 3 days making this.
